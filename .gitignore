@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Output
+hubspot_partners_au.csv
+
+# Virtual environments
+.venv/
+venv/
+env/
